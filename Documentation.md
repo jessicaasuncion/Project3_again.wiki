@@ -9,5 +9,5 @@
 # Communications:
 
 ## Git:
-![Git](https://photos.app.goo.gl/b19YFnarGgmqrKn57)
+![](https://github.com/jamiej1212/test/blob/master/2020-04-30.png?raw=true)
 
