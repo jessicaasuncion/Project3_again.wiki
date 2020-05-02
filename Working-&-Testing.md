@@ -26,4 +26,8 @@
 ### Match Swipe Feature 6 with Database
 ![](https://github.com/plau91/images/blob/master/Screenshot%20(211).png?raw=true)
 
-# Database Instance 1:
+### Message Feature with Database:
+![](https://github.com/jessicaasuncion/CS401/blob/master/message0.png)
+![](https://github.com/jessicaasuncion/CS401/blob/master/message1.png)
+![](https://github.com/jessicaasuncion/CS401/blob/master/message2.png)
+![](https://github.com/jessicaasuncion/CS401/blob/master/message3.png)
