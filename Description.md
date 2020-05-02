@@ -10,9 +10,9 @@ Login Page
 
 
 Match Activity
--Your own profile will be included within the first matches.
--Matches do not save for users yet
+* -Your own profile will be included within the first matches.
+* -Matches do not save for users yet
 
 Chat Activity
--Chat messages do not save
+* -Chat messages do not save
 
